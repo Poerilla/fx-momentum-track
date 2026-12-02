@@ -2,7 +2,7 @@
   "schema_version": 5,
   "product_name": "FX Intraday Trend",
   "tab_id": "fx_intraday_trend",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "disclaimer": "LIVE/SIM results (top) are unaudited practice fills for this strategy only. BACKTEST results (bottom) are hypothetical historical performance \u2014 not an offer to invest and not a prediction of future results. Markets, rules, and trade-level details are intentionally undisclosed.",
   "overview": {
     "style": "Systematic",
@@ -45,26 +45,26 @@
   },
   "live": {
     "kpis": {
-      "end_equity": 93812.4,
-      "total_return": -0.061876,
-      "cagr": -0.169025,
+      "end_equity": 94632.78,
+      "total_return": -0.053672,
+      "cagr": -0.147785,
       "max_dd_usd": -7190.1,
       "max_dd_pct": -0.072196,
-      "vol_daily": 0.188008,
-      "sharpe": -3.912,
-      "sortino": -11.272,
-      "calmar": -2.351,
-      "parmar": -2.351,
+      "vol_daily": 0.19013,
+      "sharpe": -3.291,
+      "sortino": -9.599,
+      "calmar": -2.055,
+      "parmar": -2.055,
       "time_underwater_pct": 0.95,
       "n_points": 20,
       "n_trades": 27,
       "trades_per_year": 78.3,
-      "win_rate": 0.1111,
-      "avg_trade_usd": -229.17,
-      "profit_factor": 0.488,
-      "avg_holding_hours": 6.55,
+      "win_rate": 0.1481,
+      "avg_trade_usd": -198.79,
+      "profit_factor": 0.553,
+      "avg_holding_hours": 7.52,
       "n_campaigns": 27,
-      "net_usd": -6187.6,
+      "net_usd": -5367.22,
       "window_start": "2026-07-28",
       "window_end": "2026-12-01"
     },
@@ -151,7 +151,7 @@
       },
       {
         "date": "2026-12-01",
-        "equity": 93812.4
+        "equity": 94632.78
       }
     ],
     "note": "Unaudited practice results for this strategy sleeve only (not full-account P&L)."
@@ -10225,26 +10225,26 @@
     "note": "Hypothetical historical study. Separated from live/sim above."
   },
   "practice_kpis": {
-    "end_equity": 93812.4,
-    "total_return": -0.061876,
-    "cagr": -0.169025,
+    "end_equity": 94632.78,
+    "total_return": -0.053672,
+    "cagr": -0.147785,
     "max_dd_usd": -7190.1,
     "max_dd_pct": -0.072196,
-    "vol_daily": 0.188008,
-    "sharpe": -3.912,
-    "sortino": -11.272,
-    "calmar": -2.351,
-    "parmar": -2.351,
+    "vol_daily": 0.19013,
+    "sharpe": -3.291,
+    "sortino": -9.599,
+    "calmar": -2.055,
+    "parmar": -2.055,
     "time_underwater_pct": 0.95,
     "n_points": 20,
     "n_trades": 27,
     "trades_per_year": 78.3,
-    "win_rate": 0.1111,
-    "avg_trade_usd": -229.17,
-    "profit_factor": 0.488,
-    "avg_holding_hours": 6.55,
+    "win_rate": 0.1481,
+    "avg_trade_usd": -198.79,
+    "profit_factor": 0.553,
+    "avg_holding_hours": 7.52,
     "n_campaigns": 27,
-    "net_usd": -6187.6,
+    "net_usd": -5367.22,
     "window_start": "2026-07-28",
     "window_end": "2026-12-01"
   },
@@ -10368,7 +10368,7 @@
     },
     {
       "date": "2026-12-01",
-      "equity": 93812.4
+      "equity": 94632.78
     }
   ],
   "equity_strategy": [
@@ -15070,5 +15070,5 @@
     }
   ],
   "campaign_net_check_usd_1x": 230948.69,
-  "practice_net_check_usd": -6187.6
+  "practice_net_check_usd": -5367.22
 }
