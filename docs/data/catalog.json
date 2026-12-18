@@ -22,6 +22,11 @@
       "id": "index_intraday_trend",
       "name": "Index Intraday Trend",
       "data": "data/index_intraday_trend.json"
+    },
+    {
+      "id": "index_tactical_trend",
+      "name": "Index Tactical Trend",
+      "data": "data/index_tactical_trend.json"
     }
   ],
   "disclaimer": "LIVE/SIM (top) is unaudited practice. BACKTEST (bottom) is hypothetical \u2014 not an offer to invest."
