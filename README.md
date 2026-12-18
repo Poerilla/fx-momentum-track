@@ -8,6 +8,7 @@ Tabs:
 - **FX Momentum**
 - **FX Intraday Trend**
 - **Index Momentum**
+- **Index Intraday Trend**
 
 Each tab separates **LIVE/SIM** (unaudited practice) from **BACKTEST**
 (hypothetical). Growth of $100,000 additive path. No benchmark overlay.

@@ -19,7 +19,7 @@
     },
     "live": {
       "start": "2026-09-03",
-      "end": "2026-12-17",
+      "end": "2026-12-18",
       "label": "LIVE / SIM (unaudited)"
     }
   },
@@ -45,28 +45,28 @@
   },
   "live": {
     "kpis": {
-      "end_equity": 91460.0,
-      "total_return": -0.0854,
-      "cagr": -0.266939,
+      "end_equity": 91198.0,
+      "total_return": -0.08802,
+      "cagr": -0.27202,
       "max_dd_usd": -11730.0,
       "max_dd_pct": -0.115421,
-      "vol_daily": 0.181936,
-      "sharpe": -3.224,
-      "sortino": -3.66,
-      "calmar": -2.276,
-      "parmar": -2.276,
-      "time_underwater_pct": 0.9773,
-      "n_points": 44,
-      "n_trades": 44,
-      "trades_per_year": 153.1,
-      "win_rate": 0.25,
-      "avg_trade_usd": -194.09,
-      "profit_factor": 0.567,
+      "vol_daily": 0.179861,
+      "sharpe": -3.278,
+      "sortino": -3.729,
+      "calmar": -2.319,
+      "parmar": -2.319,
+      "time_underwater_pct": 0.9778,
+      "n_points": 45,
+      "n_trades": 45,
+      "trades_per_year": 155.1,
+      "win_rate": 0.2444,
+      "avg_trade_usd": -195.6,
+      "profit_factor": 0.56,
       "avg_holding_hours": 0.19,
-      "n_campaigns": 44,
-      "net_usd": -8540.0,
+      "n_campaigns": 45,
+      "net_usd": -8802.0,
       "window_start": "2026-09-03",
-      "window_end": "2026-12-17"
+      "window_end": "2026-12-18"
     },
     "equity": [
       {
@@ -248,6 +248,10 @@
       {
         "date": "2026-12-17",
         "equity": 91460.0
+      },
+      {
+        "date": "2026-12-18",
+        "equity": 91198.0
       }
     ],
     "note": "Unaudited practice results for this strategy sleeve only (not full-account P&L)."
@@ -4195,28 +4199,28 @@
     "note": "Hypothetical historical study. Separated from live/sim above."
   },
   "practice_kpis": {
-    "end_equity": 91460.0,
-    "total_return": -0.0854,
-    "cagr": -0.266939,
+    "end_equity": 91198.0,
+    "total_return": -0.08802,
+    "cagr": -0.27202,
     "max_dd_usd": -11730.0,
     "max_dd_pct": -0.115421,
-    "vol_daily": 0.181936,
-    "sharpe": -3.224,
-    "sortino": -3.66,
-    "calmar": -2.276,
-    "parmar": -2.276,
-    "time_underwater_pct": 0.9773,
-    "n_points": 44,
-    "n_trades": 44,
-    "trades_per_year": 153.1,
-    "win_rate": 0.25,
-    "avg_trade_usd": -194.09,
-    "profit_factor": 0.567,
+    "vol_daily": 0.179861,
+    "sharpe": -3.278,
+    "sortino": -3.729,
+    "calmar": -2.319,
+    "parmar": -2.319,
+    "time_underwater_pct": 0.9778,
+    "n_points": 45,
+    "n_trades": 45,
+    "trades_per_year": 155.1,
+    "win_rate": 0.2444,
+    "avg_trade_usd": -195.6,
+    "profit_factor": 0.56,
     "avg_holding_hours": 0.19,
-    "n_campaigns": 44,
-    "net_usd": -8540.0,
+    "n_campaigns": 45,
+    "net_usd": -8802.0,
     "window_start": "2026-09-03",
-    "window_end": "2026-12-17"
+    "window_end": "2026-12-18"
   },
   "kpis": {
     "end_equity": 194493.5,
@@ -4435,6 +4439,10 @@
     {
       "date": "2026-12-17",
       "equity": 91460.0
+    },
+    {
+      "date": "2026-12-18",
+      "equity": 91198.0
     }
   ],
   "equity_strategy": [
@@ -6248,5 +6256,5 @@
     }
   ],
   "campaign_net_check_usd_1x": 94493.5,
-  "practice_net_check_usd": -8540.0
+  "practice_net_check_usd": -8802.0
 }

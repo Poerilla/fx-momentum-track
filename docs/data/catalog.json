@@ -17,6 +17,11 @@
       "id": "index_momentum",
       "name": "Index Momentum",
       "data": "data/index_momentum.json"
+    },
+    {
+      "id": "index_intraday_trend",
+      "name": "Index Intraday Trend",
+      "data": "data/index_intraday_trend.json"
     }
   ],
   "disclaimer": "LIVE/SIM (top) is unaudited practice. BACKTEST (bottom) is hypothetical \u2014 not an offer to invest."
