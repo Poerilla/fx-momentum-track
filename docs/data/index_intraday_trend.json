@@ -2,7 +2,7 @@
   "schema_version": 5,
   "product_name": "Index Intraday Trend",
   "tab_id": "index_intraday_trend",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "disclaimer": "LIVE/SIM results (top) are unaudited practice fills for this strategy only. BACKTEST results (bottom) are hypothetical historical performance \u2014 not an offer to invest and not a prediction of future results. Markets, rules, and trade-level details are intentionally undisclosed.",
   "overview": {
     "style": "Systematic",
@@ -19,7 +19,7 @@
     },
     "live": {
       "start": "2026-12-18",
-      "end": "2026-12-18",
+      "end": "2026-12-24",
       "label": "LIVE / SIM (unaudited)"
     }
   },
@@ -50,17 +50,17 @@
       "max_dd_usd": 0.0,
       "max_dd_pct": 0.0,
       "time_underwater_pct": 0.0,
-      "n_points": 1,
-      "n_trades": 1,
-      "trades_per_year": 1000000000.0,
-      "win_rate": 1.0,
-      "avg_trade_usd": 967.9,
+      "n_points": 2,
+      "n_trades": 2,
+      "trades_per_year": 121.8,
+      "win_rate": 0.5,
+      "avg_trade_usd": 483.95,
       "profit_factor": null,
-      "avg_holding_hours": 6.25,
-      "n_campaigns": 1,
+      "avg_holding_hours": 3.13,
+      "n_campaigns": 2,
       "net_usd": 967.9,
       "window_start": "2026-12-18",
-      "window_end": "2026-12-18"
+      "window_end": "2026-12-24"
     },
     "equity": [
       {
@@ -69,6 +69,10 @@
       },
       {
         "date": "2026-12-18",
+        "equity": 100967.9
+      },
+      {
+        "date": "2026-12-24",
         "equity": 100967.9
       }
     ],
@@ -3278,17 +3282,17 @@
     "max_dd_usd": 0.0,
     "max_dd_pct": 0.0,
     "time_underwater_pct": 0.0,
-    "n_points": 1,
-    "n_trades": 1,
-    "trades_per_year": 1000000000.0,
-    "win_rate": 1.0,
-    "avg_trade_usd": 967.9,
+    "n_points": 2,
+    "n_trades": 2,
+    "trades_per_year": 121.8,
+    "win_rate": 0.5,
+    "avg_trade_usd": 483.95,
     "profit_factor": null,
-    "avg_holding_hours": 6.25,
-    "n_campaigns": 1,
+    "avg_holding_hours": 3.13,
+    "n_campaigns": 2,
     "net_usd": 967.9,
     "window_start": "2026-12-18",
-    "window_end": "2026-12-18"
+    "window_end": "2026-12-24"
   },
   "kpis": {
     "end_equity": 117683.75,
@@ -3334,6 +3338,10 @@
     },
     {
       "date": "2026-12-18",
+      "equity": 100967.9
+    },
+    {
+      "date": "2026-12-24",
       "equity": 100967.9
     }
   ],

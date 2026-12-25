@@ -2,7 +2,7 @@
   "schema_version": 5,
   "product_name": "Index Tactical Trend",
   "tab_id": "index_tactical_trend",
-  "as_of": "2026-12-24",
+  "as_of": "2026-12-25",
   "disclaimer": "LIVE/SIM results (top) are unaudited practice fills for this strategy only. BACKTEST results (bottom) are hypothetical historical performance \u2014 not an offer to invest and not a prediction of future results. Markets, rules, and trade-level details are intentionally undisclosed.",
   "overview": {
     "style": "Systematic",
@@ -18,8 +18,8 @@
       "label": "BACKTEST"
     },
     "live": {
-      "start": "2026-12-23",
-      "end": "2026-12-23",
+      "start": "2026-12-24",
+      "end": "2026-12-24",
       "label": "LIVE / SIM (unaudited)"
     }
   },
@@ -45,31 +45,31 @@
   },
   "live": {
     "kpis": {
-      "end_equity": 100000.0,
-      "total_return": 0.0,
+      "end_equity": 101138.4,
+      "total_return": 0.011384,
       "max_dd_usd": 0.0,
       "max_dd_pct": 0.0,
       "time_underwater_pct": 0.0,
       "n_points": 1,
-      "n_trades": 1,
-      "trades_per_year": 1000000000.0,
-      "win_rate": 0.0,
-      "avg_trade_usd": 0.0,
+      "n_trades": 2,
+      "trades_per_year": 2000000000.0,
+      "win_rate": 0.5,
+      "avg_trade_usd": 569.2,
       "profit_factor": null,
-      "avg_holding_hours": 0.0,
-      "n_campaigns": 1,
-      "net_usd": 0.0,
-      "window_start": "2026-12-23",
-      "window_end": "2026-12-23"
+      "avg_holding_hours": 11.6,
+      "n_campaigns": 2,
+      "net_usd": 1138.4,
+      "window_start": "2026-12-24",
+      "window_end": "2026-12-24"
     },
     "equity": [
       {
-        "date": "2026-12-22",
+        "date": "2026-12-23",
         "equity": 100000.0
       },
       {
-        "date": "2026-12-23",
-        "equity": 100000.0
+        "date": "2026-12-24",
+        "equity": 101138.4
       }
     ],
     "note": "Unaudited practice results for this strategy sleeve only (not full-account P&L)."
@@ -2993,22 +2993,22 @@
     "note": "Hypothetical historical study. Separated from live/sim above."
   },
   "practice_kpis": {
-    "end_equity": 100000.0,
-    "total_return": 0.0,
+    "end_equity": 101138.4,
+    "total_return": 0.011384,
     "max_dd_usd": 0.0,
     "max_dd_pct": 0.0,
     "time_underwater_pct": 0.0,
     "n_points": 1,
-    "n_trades": 1,
-    "trades_per_year": 1000000000.0,
-    "win_rate": 0.0,
-    "avg_trade_usd": 0.0,
+    "n_trades": 2,
+    "trades_per_year": 2000000000.0,
+    "win_rate": 0.5,
+    "avg_trade_usd": 569.2,
     "profit_factor": null,
-    "avg_holding_hours": 0.0,
-    "n_campaigns": 1,
-    "net_usd": 0.0,
-    "window_start": "2026-12-23",
-    "window_end": "2026-12-23"
+    "avg_holding_hours": 11.6,
+    "n_campaigns": 2,
+    "net_usd": 1138.4,
+    "window_start": "2026-12-24",
+    "window_end": "2026-12-24"
   },
   "kpis": {
     "end_equity": 127898.24,
@@ -3049,12 +3049,12 @@
   },
   "equity_practice": [
     {
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "equity": 100000.0
     },
     {
-      "date": "2026-12-23",
-      "equity": 100000.0
+      "date": "2026-12-24",
+      "equity": 101138.4
     }
   ],
   "equity_strategy": [
@@ -4356,5 +4356,5 @@
     }
   ],
   "campaign_net_check_usd_1x": 27898.24,
-  "practice_net_check_usd": 0.0
+  "practice_net_check_usd": 1138.4
 }
